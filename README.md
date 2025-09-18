@@ -1,124 +1,206 @@
-# Cognitive Student Portal Dashboard
+# Student Analysis Dashboard
 
-![Project Banner](https://via.placeholder.com/800x200/4F46E5/FFFFFF?text=Cognitive+Student+Portal+Dashboard)
+A comprehensive student performance analysis dashboard built with Next.js, React, and Express.js. This application provides insights into student cognitive skills, performance metrics, and learning patterns through interactive visualizations.
 
-[![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org/)
-[![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)](https://expressjs.com/)
-[![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
+## 🚀 Features
 
-## Overview
+### 📊 **Interactive Dashboard**
+- **Statistics Cards** - Total students, average scores, comprehension metrics
+- **Multiple Chart Types** - Pie, Bar, Line, and Area charts for student profiles
+- **Real-time Data** - Live updates from backend API
+- **Responsive Design** - Works on desktop, tablet, and mobile
 
-Welcome to the **Cognitive Student Portal Dashboard**! This cutting-edge web application empowers students with seamless access to their academic journey. Built with modern technologies, it offers a sleek, intuitive interface for managing fees, timetables, attendance, exams, and more—all in one place.
+### 🎯 **Student Management**
+- **Student Table** - Searchable, sortable table with pagination
+- **Performance Tracking** - Monitor cognitive skills and assessment scores
+- **Learning Personas** - AI-powered student categorization
+- **Data Export** - CSV integration for data management
 
-Whether you're a student tracking your progress or an educator monitoring insights, this dashboard transforms data into actionable knowledge.
+### 📈 **Analytics & Insights**
+- **Skill Correlations** - Understand relationships between different cognitive skills
+- **Performance Trends** - Track student progress over time
+- **AI Insights** - Automated recommendations and findings
+- **Visual Analytics** - Interactive charts and graphs
 
-## Features
+### 🎨 **Modern UI/UX**
+- **Sidebar Navigation** - Easy access to all features
+- **Clean Design** - White background with black text for readability
+- **Interactive Elements** - Hover effects and smooth transitions
+- **Professional Layout** - Modern, clean interface
 
-| Feature | Description |
-|---------|-------------|
-| **Secure Login** | Robust authentication system for safe access |
-| **Modular Dashboard** | Intuitive sidebar navigation for easy exploration |
-| **Info Cards** | Quick summaries of fees, mentorship, support tickets, and timetables |
-| **Fees & Payments** | Comprehensive payment options and tracking |
-| **Timetable Module** | Weekly schedule at your fingertips |
-| **Attendance Tracking** | Per-course attendance percentages with insights |
-| **Examinations Hub** | Timetables, results, and hall ticket downloads |
-| **Responsive Design** | Modern UI that works perfectly on all devices |
-| **Backend API** | Powerful server-side analytics and data serving |
+## 🛠️ Technology Stack
 
-## Quick Start
+### Frontend
+- **Next.js 15.5.3** - React framework with App Router
+- **React 19.1.0** - UI library
+- **TypeScript** - Type safety and better development experience
+- **Tailwind CSS** - Utility-first CSS framework
+- **Recharts** - Data visualization library
+- **Lucide React** - Icon library
+
+### Backend
+- **Express.js** - Web application framework
+- **Node.js** - JavaScript runtime
+- **CSV Parser** - Data processing
+- **CORS** - Cross-origin resource sharing
+
+## 📁 Project Structure
+
+```
+student_dashboard/
+├── src/
+│   ├── app/
+│   │   ├── layout.tsx          # Root layout component
+│   │   ├── page.tsx            # Main dashboard page
+│   │   ├── globals.css         # Global styles
+│   │   └── not-found.tsx       # 404 error page
+│   ├── components/
+│   │   ├── Charts.tsx          # Chart components (Pie, Bar, Line, Area)
+│   │   ├── Insights.tsx        # AI insights component
+│   │   ├── Sidebar.tsx         # Navigation sidebar
+│   │   ├── StatsCards.tsx      # Statistics cards
+│   │   └── StudentTable.tsx    # Student data table
+│   └── lib/
+│       └── api.ts              # API client and types
+├── backend/
+│   ├── server.js               # Express server
+│   ├── package.json            # Backend dependencies
+│   └── student_data.csv        # Sample student data
+├── public/                     # Static assets
+├── package.json                # Frontend dependencies
+├── tsconfig.json               # TypeScript configuration
+└── README.md                   # This file
+```
+
+## 🚀 Getting Started
 
 ### Prerequisites
-- Node.js (v16 or higher recommended)
-- npm or yarn package manager
+- Node.js (v18 or higher)
+- npm or yarn
 
-### Backend Setup
-1. Navigate to the backend directory:
+### Installation
+
+1. **Clone the repository**
    ```bash
-   cd cognitive-dashboard/backend
+   git clone https://github.com/suthejats/student_analysis.git
+   cd student_analysis
    ```
-2. Install dependencies:
+
+2. **Install frontend dependencies**
    ```bash
    npm install
    ```
-3. Start the backend server:
+
+3. **Install backend dependencies**
    ```bash
+   cd backend
+   npm install
+   cd ..
+   ```
+
+4. **Start the development servers**
+
+   **Backend (Terminal 1):**
+   ```bash
+   cd backend
    npm start
    ```
-   The backend API will be running at `http://localhost:5000`.
 
-### Frontend Setup
-1. Navigate to the frontend directory:
-   ```bash
-   cd cognitive-dashboard
-   ```
-2. Install dependencies:
-   ```bash
-   npm install
-   ```
-3. Start the development server:
+   **Frontend (Terminal 2):**
    ```bash
    npm run dev
    ```
-   Your dashboard will be live at `http://localhost:3000`.
+
+5. **Open your browser**
+   - Frontend: http://localhost:3000
+   - Backend API: http://localhost:5000
+
+## 📊 Available Scripts
+
+### Frontend
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm run start` - Start production server
+- `npm run lint` - Run ESLint
+
+### Backend
+- `npm start` - Start Express server
+- `npm run dev` - Start with nodemon (if available)
+
+## 🎯 Key Features Explained
+
+### Chart Types
+- **Pie Chart** - Shows skill distribution as percentages
+- **Bar Chart** - Compares skill values side by side
+- **Line Chart** - Displays trends and progressions
+- **Area Chart** - Visualizes skill levels with filled areas
+
+### Student Data
+- **Cognitive Skills** - Comprehension, Attention, Focus, Retention
+- **Performance Metrics** - Assessment scores, engagement time
+- **Learning Personas** - AI-categorized student types
+- **Real-time Updates** - Live data from CSV backend
+
+### Navigation
+- **Dashboard** - Main overview with charts and statistics
+- **Students** - Student management and data table
+- **Insights** - AI-powered analysis and recommendations
+- **Recommendations** - Personalized suggestions (coming soon)
+
+## 🔧 Configuration
 
 ### Environment Variables
-Configure your environment by setting `NEXT_PUBLIC_BACKEND_URL` in the frontend `.env.local` file to match your backend API URL.
+Create a `.env.local` file in the root directory:
+```
+NEXT_PUBLIC_BACKEND_URL=http://localhost:5000
+```
 
-## Usage
+### Data Source
+The application uses `backend/student_data.csv` as the data source. You can:
+- Replace with your own CSV file
+- Modify the data structure in `backend/server.js`
+- Add new fields to the Student type in `src/lib/api.ts`
 
-1. Visit the login page at `http://localhost:3000/login`.
-2. Log in with:
-   - Username: `student`
-   - Password: `password`
-3. Explore the dashboard using the sidebar to access various modules.
+## 🚀 Deployment
 
-## Screenshots
+### Frontend (Vercel/Netlify)
+1. Connect your GitHub repository
+2. Set build command: `npm run build`
+3. Set output directory: `.next`
+4. Deploy!
 
-*Add screenshots here to showcase the dashboard's interface and features.*
+### Backend (Railway/Heroku)
+1. Connect your GitHub repository
+2. Set start command: `cd backend && npm start`
+3. Add environment variables if needed
+4. Deploy!
 
-## Deployment
-
-Ready to go live? This project is optimized for deployment on Vercel!
-
-- Connect your GitHub repository to Vercel.
-- Configure environment variables as needed.
-- Deploy with a single click!
-
-## Contributing
-
-We welcome contributions! Here's how you can get involved:
+## 🤝 Contributing
 
 1. Fork the repository
-2. Create a feature branch: `git checkout -b feature/amazing-feature`
-3. Commit your changes: `git commit -m 'Add amazing feature'`
-4. Push to the branch: `git push origin feature/amazing-feature`
-5. Open a Pull Request
+2. Create a feature branch: `git checkout -b feature-name`
+3. Commit changes: `git commit -m "Add feature"`
+4. Push to branch: `git push origin feature-name`
+5. Submit a pull request
 
-## Roadmap
+## 📝 License
 
-- [ ] Mobile app version
-- [ ] Dark mode toggle
-- [ ] Advanced analytics dashboard
-- [ ] Notification system
-- [ ] Search functionality across modules
+This project is open source and available under the [MIT License](LICENSE).
 
-## FAQ
+## 🙏 Acknowledgments
 
-**Q: How do I reset my password?**  
-A: Contact your administrator or use the forgot password feature (coming soon!).
+- Built with Next.js and React
+- Charts powered by Recharts
+- Icons from Lucide React
+- Styled with Tailwind CSS
 
-**Q: Is the dashboard mobile-friendly?**  
-A: Absolutely! It's fully responsive and works great on all devices.
+## 📞 Support
 
-**Q: Can I customize the dashboard?**  
-A: Yes! The modular design makes it easy to add or modify components.
-
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+If you have any questions or need help, please:
+- Open an issue on GitHub
+- Check the documentation
+- Review the code comments
 
 ---
 
-Made with love for students, by developers who care about education.
+**Happy Analyzing! 📊✨**
