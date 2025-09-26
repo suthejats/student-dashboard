@@ -151,6 +151,48 @@ export default function DashboardPage() {
             </div>
           </div>
         );
+      case 'fees':
+        return (
+          <div className="space-y-6">
+            <div>
+              <h1 className="text-2xl font-bold">Fees</h1>
+              <p className="text-gray-600">Manage your fee payments and view payment history.</p>
+            </div>
+            <div className="bg-white rounded-xl border p-6">
+              <h3 className="text-lg font-semibold mb-4">Fee Structure</h3>
+              <table className="w-full text-left">
+                <thead>
+                  <tr className="border-b">
+                    <th className="py-2">Fee Type</th>
+                    <th className="py-2">Amount</th>
+                    <th className="py-2">Due Date</th>
+                    <th className="py-2">Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr className="border-b">
+                    <td className="py-2">Tuition Fee</td>
+                    <td className="py-2">$5,000</td>
+                    <td className="py-2">2024-09-01</td>
+                    <td className="py-2 text-green-600">Paid</td>
+                  </tr>
+                  <tr className="border-b">
+                    <td className="py-2">Library Fee</td>
+                    <td className="py-2">$200</td>
+                    <td className="py-2">2024-09-15</td>
+                    <td className="py-2 text-yellow-600">Pending</td>
+                  </tr>
+                  <tr className="border-b">
+                    <td className="py-2">Lab Fee</td>
+                    <td className="py-2">$300</td>
+                    <td className="py-2">2024-10-01</td>
+                    <td className="py-2 text-red-600">Overdue</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        );
       case 'timetable':
         return (
           <div className="space-y-6">
@@ -159,8 +201,49 @@ export default function DashboardPage() {
               <p className="text-gray-600">View class schedules and academic calendar.</p>
             </div>
             <div className="bg-white rounded-xl border p-6">
-              <h3 className="text-lg font-semibold mb-4">Coming Soon</h3>
-              <p className="text-gray-600">Timetable functionality will be available here.</p>
+              <h3 className="text-lg font-semibold mb-4">Weekly Schedule</h3>
+              <table className="w-full text-left">
+                <thead>
+                  <tr className="border-b">
+                    <th className="py-2">Day</th>
+                    <th className="py-2">Time</th>
+                    <th className="py-2">Subject</th>
+                    <th className="py-2">Room</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr className="border-b">
+                    <td className="py-2">Monday</td>
+                    <td className="py-2">9:00 AM - 10:30 AM</td>
+                    <td className="py-2">Mathematics</td>
+                    <td className="py-2">Room 101</td>
+                  </tr>
+                  <tr className="border-b">
+                    <td className="py-2">Monday</td>
+                    <td className="py-2">11:00 AM - 12:30 PM</td>
+                    <td className="py-2">Physics</td>
+                    <td className="py-2">Lab 201</td>
+                  </tr>
+                  <tr className="border-b">
+                    <td className="py-2">Tuesday</td>
+                    <td className="py-2">9:00 AM - 10:30 AM</td>
+                    <td className="py-2">Chemistry</td>
+                    <td className="py-2">Lab 202</td>
+                  </tr>
+                  <tr className="border-b">
+                    <td className="py-2">Wednesday</td>
+                    <td className="py-2">10:00 AM - 11:30 AM</td>
+                    <td className="py-2">Biology</td>
+                    <td className="py-2">Room 102</td>
+                  </tr>
+                  <tr className="border-b">
+                    <td className="py-2">Thursday</td>
+                    <td className="py-2">1:00 PM - 2:30 PM</td>
+                    <td className="py-2">English</td>
+                    <td className="py-2">Room 103</td>
+                  </tr>
+                </tbody>
+              </table>
             </div>
           </div>
         );
@@ -172,8 +255,43 @@ export default function DashboardPage() {
               <p className="text-gray-600">Track and manage student attendance records.</p>
             </div>
             <div className="bg-white rounded-xl border p-6">
-              <h3 className="text-lg font-semibold mb-4">Coming Soon</h3>
-              <p className="text-gray-600">Attendance tracking will be available here.</p>
+              <h3 className="text-lg font-semibold mb-4">Recent Attendance</h3>
+              <table className="w-full text-left">
+                <thead>
+                  <tr className="border-b">
+                    <th className="py-2">Date</th>
+                    <th className="py-2">Subject</th>
+                    <th className="py-2">Status</th>
+                    <th className="py-2">Time</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr className="border-b">
+                    <td className="py-2">2024-09-15</td>
+                    <td className="py-2">Mathematics</td>
+                    <td className="py-2 text-green-600">Present</td>
+                    <td className="py-2">9:00 AM</td>
+                  </tr>
+                  <tr className="border-b">
+                    <td className="py-2">2024-09-14</td>
+                    <td className="py-2">Physics</td>
+                    <td className="py-2 text-green-600">Present</td>
+                    <td className="py-2">11:00 AM</td>
+                  </tr>
+                  <tr className="border-b">
+                    <td className="py-2">2024-09-13</td>
+                    <td className="py-2">Chemistry</td>
+                    <td className="py-2 text-red-600">Absent</td>
+                    <td className="py-2">9:00 AM</td>
+                  </tr>
+                  <tr className="border-b">
+                    <td className="py-2">2024-09-12</td>
+                    <td className="py-2">Biology</td>
+                    <td className="py-2 text-green-600">Present</td>
+                    <td className="py-2">10:00 AM</td>
+                  </tr>
+                </tbody>
+              </table>
             </div>
           </div>
         );
@@ -185,8 +303,39 @@ export default function DashboardPage() {
               <p className="text-gray-600">Manage exam schedules and results.</p>
             </div>
             <div className="bg-white rounded-xl border p-6">
-              <h3 className="text-lg font-semibold mb-4">Coming Soon</h3>
-              <p className="text-gray-600">Exam management will be available here.</p>
+              <h3 className="text-lg font-semibold mb-4">Upcoming Exams</h3>
+              <div className="space-y-4">
+                <div className="border rounded-lg p-4">
+                  <div className="flex justify-between items-start">
+                    <div>
+                      <h4 className="font-semibold">Mathematics Final Exam</h4>
+                      <p className="text-gray-600">Date: 2024-10-15 | Time: 10:00 AM - 12:00 PM</p>
+                      <p className="text-gray-600">Duration: 2 hours | Room: Hall A</p>
+                    </div>
+                    <span className="bg-blue-100 text-blue-800 px-2 py-1 rounded text-sm">Scheduled</span>
+                  </div>
+                </div>
+                <div className="border rounded-lg p-4">
+                  <div className="flex justify-between items-start">
+                    <div>
+                      <h4 className="font-semibold">Physics Midterm</h4>
+                      <p className="text-gray-600">Date: 2024-10-20 | Time: 2:00 PM - 4:00 PM</p>
+                      <p className="text-gray-600">Duration: 2 hours | Room: Lab 201</p>
+                    </div>
+                    <span className="bg-yellow-100 text-yellow-800 px-2 py-1 rounded text-sm">Pending</span>
+                  </div>
+                </div>
+                <div className="border rounded-lg p-4">
+                  <div className="flex justify-between items-start">
+                    <div>
+                      <h4 className="font-semibold">Chemistry Lab Exam</h4>
+                      <p className="text-gray-600">Date: 2024-10-25 | Time: 9:00 AM - 11:00 AM</p>
+                      <p className="text-gray-600">Duration: 2 hours | Room: Lab 202</p>
+                    </div>
+                    <span className="bg-green-100 text-green-800 px-2 py-1 rounded text-sm">Completed</span>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         );
@@ -198,8 +347,39 @@ export default function DashboardPage() {
               <p className="text-gray-600">View and manage student assignments.</p>
             </div>
             <div className="bg-white rounded-xl border p-6">
-              <h3 className="text-lg font-semibold mb-4">Coming Soon</h3>
-              <p className="text-gray-600">Assignment management will be available here.</p>
+              <h3 className="text-lg font-semibold mb-4">Recent Assignments</h3>
+              <div className="space-y-4">
+                <div className="border rounded-lg p-4">
+                  <div className="flex justify-between items-start">
+                    <div>
+                      <h4 className="font-semibold">Math Problem Set 5</h4>
+                      <p className="text-gray-600">Due: 2024-09-20 | Subject: Mathematics</p>
+                      <p className="text-gray-600">Grade: 85/100</p>
+                    </div>
+                    <span className="bg-green-100 text-green-800 px-2 py-1 rounded text-sm">Submitted</span>
+                  </div>
+                </div>
+                <div className="border rounded-lg p-4">
+                  <div className="flex justify-between items-start">
+                    <div>
+                      <h4 className="font-semibold">Physics Lab Report</h4>
+                      <p className="text-gray-600">Due: 2024-09-25 | Subject: Physics</p>
+                      <p className="text-gray-600">Grade: Pending</p>
+                    </div>
+                    <span className="bg-yellow-100 text-yellow-800 px-2 py-1 rounded text-sm">Submitted</span>
+                  </div>
+                </div>
+                <div className="border rounded-lg p-4">
+                  <div className="flex justify-between items-start">
+                    <div>
+                      <h4 className="font-semibold">Chemistry Essay</h4>
+                      <p className="text-gray-600">Due: 2024-09-30 | Subject: Chemistry</p>
+                      <p className="text-gray-600">Grade: N/A</p>
+                    </div>
+                    <span className="bg-red-100 text-red-800 px-2 py-1 rounded text-sm">Pending</span>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         );

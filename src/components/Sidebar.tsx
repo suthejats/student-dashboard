@@ -1,14 +1,15 @@
 "use client";
 import React from 'react';
-import { 
-  BarChart3, 
-  Users, 
-  Lightbulb, 
-  Target, 
-  Calendar, 
-  CheckCircle, 
-  FileText, 
-  BookOpen 
+import {
+  BarChart3,
+  Users,
+  Lightbulb,
+  Target,
+  Calendar,
+  CheckCircle,
+  FileText,
+  BookOpen,
+  DollarSign
 } from 'lucide-react';
 
 interface SidebarProps {
@@ -25,6 +26,7 @@ export function Sidebar({ activeSection, onSectionChange }: SidebarProps) {
   ];
 
   const academicSections = [
+    { id: 'fees', label: 'Fees', icon: DollarSign },
     { id: 'timetable', label: 'Timetable', icon: Calendar },
     { id: 'attendance', label: 'Attendance', icon: CheckCircle },
     { id: 'exams', label: 'Exams', icon: FileText },
@@ -67,7 +69,7 @@ export function Sidebar({ activeSection, onSectionChange }: SidebarProps) {
 
         {/* Academic Section Header */}
         <div className="mb-4">
-          <h3 className="text-sm font-medium text-gray-500 uppercase tracking-wider">Fees</h3>
+          <h3 className="text-sm font-medium text-gray-500 uppercase tracking-wider">Academic</h3>
         </div>
 
         {/* Academic Navigation */}
